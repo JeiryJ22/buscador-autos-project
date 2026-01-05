@@ -1,0 +1,21 @@
+body {
+    font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+h1 {
+    font-family: 'Staatliches', cursive;
+}
+.alerta {
+    padding: .8rem;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+    font-size: 1rem;
+}
+.error {
+    background-color: red;
+}
